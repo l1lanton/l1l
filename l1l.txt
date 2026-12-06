@@ -4,6 +4,10 @@ b-cdn.net
 //big-sushi-rise.ru
 //quantum-phantom-moon.ru
 
+// shikimori
+shikimori.io
+cdnvideohub.com
+
 // manga
 mangadex.network
 
